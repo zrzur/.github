@@ -45,7 +45,6 @@ In Arabic, every screen reads from right to left, and English and German get the
 | [sdk-js](https://github.com/zrzur/sdk-js) | Library for bots and apps | TypeScript |
 | [self-hosted](https://github.com/zrzur/self-hosted) | Run your own server | Docker Compose |
 | [website](https://github.com/zrzur/website) | The source of zrzur.com | Solid.js, Vite |
-| [sanad](https://github.com/zrzur/sanad) | Example bot, built with the SDK | JavaScript |
 
 Each has two branches: `main` is the released version, `beta` is what comes next.
 
