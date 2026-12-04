@@ -8,6 +8,8 @@
   <a href="https://zrzur.com">Website</a> ·
   <a href="https://app.zrzur.com">Open the app</a> ·
   <a href="https://zrzur.com/download">Download</a> ·
+  <a href="https://developers.zrzur.com">Developers</a> ·
+  <a href="https://zrzur.cc/zrzur">Official server</a> ·
   <a href="https://discover.zrzur.com">Discover servers</a> ·
   <a href="https://zrzur.com/blog">Blog</a>
 </p>
@@ -21,7 +23,7 @@ Zrzur (زرزور) is an open-source home for friends and communities. You make 
 - **Files, link previews, reactions, replies** and a message history you can go back through
 - **Discover**: public servers that anyone can find and join
 - **Bots and apps** through an open API, with slash commands, buttons and forms
-- **In the browser** and as an app for Windows, macOS and Linux
+- **In the browser**, as an app for Windows, macOS and Linux, and on Android, iPhone and iPad
 
 In Arabic, every screen reads from right to left, and English and German get the same care. The app follows your device's language.
 
@@ -42,11 +44,16 @@ In Arabic, every screen reads from right to left, and English and German get the
 | [backend](https://github.com/zrzur/backend) | REST API, real-time events, files, media proxy | Rust |
 | [web](https://github.com/zrzur/web) | The app in the browser, also a PWA | Solid.js, TypeScript |
 | [desktop](https://github.com/zrzur/desktop) | The app for Windows, macOS and Linux | Electron |
-| [sdk-js](https://github.com/zrzur/sdk-js) | Library for bots and apps | TypeScript |
+| [mobile](https://github.com/zrzur/mobile) | The app for Android, iPhone and iPad | Expo, React Native |
+| [sdk-js](https://github.com/zrzur/sdk-js) | `@zrzur/sdk`, the library for bots and apps | TypeScript |
 | [self-hosted](https://github.com/zrzur/self-hosted) | Run your own server | Docker Compose |
 | [website](https://github.com/zrzur/website) | The source of zrzur.com | Solid.js, Vite |
 
-Each has two branches: `main` is the released version, `beta` is what comes next.
+Each has two branches: `main` is the released version, `beta` is what comes next. Every repository keeps a `CHANGELOG.md`, and its releases are on GitHub Releases.
+
+## Versions
+
+Zrzur products share one version in the form **YY.M.N**: the year (`26` is 2026), the release line within that year, and the release in that line, for example **26.3.5**. Pre-releases add `-beta.N`, and every repository tags a release as `v` plus the version. The library `@zrzur/sdk` follows semantic versioning on npm.
 
 ## Who builds Zrzur
 
@@ -85,8 +92,10 @@ Thank you to everyone who supports Zrzur by sharing it, suggesting ideas, report
 ## Take part
 
 - **Found a bug?** Open an issue in the repository it belongs to.
-- **Found a security problem?** Do not open an issue. Follow `SECURITY.md` in that repository.
-- **Want to change something?** Read `CONTRIBUTING.md` in that repository first.
+- **Found a security problem?** Do not open an issue. Follow the [security policy](https://github.com/zrzur/.github/blob/main/SECURITY.md).
+- **Want to change something?** Read the [contributing guide](https://github.com/zrzur/.github/blob/main/CONTRIBUTING.md) and the repository's own `CONTRIBUTING.md` first.
+- **Building a bot or an app?** Start at [developers.zrzur.com](https://developers.zrzur.com).
+- **Want to talk?** Join the [official server](https://zrzur.cc/zrzur).
 - **Anything else:** support@zrzur.com
 - ☕ Support the running costs: [ko-fi.com/zrzur](https://ko-fi.com/zrzur)
 
@@ -101,7 +110,8 @@ Zrzur is built on **Stoat**, the open-source chat software that used to be calle
 | desktop | [stoatchat/for-desktop](https://github.com/stoatchat/for-desktop) | `v1.5.4` |
 | self-hosted | [stoatchat/self-hosted](https://github.com/stoatchat/self-hosted) | |
 | sdk-js | stoat.js, © Pawel Makles and contributors | |
+| mobile | Written for Zrzur; parts taken from Zrzur Web | |
 
-The server and the apps are licensed under AGPL-3.0 or later, the library under MIT. Every repository keeps the original copyright notices in `NOTICE` and lists our changes in `MODIFICATIONS.md`.
+The server is licensed under AGPL-3.0 or later, the apps under AGPL-3.0 only (as their upstream code grants), and the library under MIT. Every repository keeps the original copyright notices in `NOTICE` and lists our changes in `MODIFICATIONS.md`.
 
 Zrzur is an independent chat platform based on the open-source Stoat software (formerly Revolt), licensed under AGPL-3.0 or later. Zrzur is not affiliated with Stoat, stoat.chat or Revolt Platforms Ltd. Please do not report Zrzur issues to the Stoat team.

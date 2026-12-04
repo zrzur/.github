@@ -41,6 +41,8 @@ body:
         - Desktop app on Windows
         - Desktop app on macOS
         - Desktop app on Linux
+        - Phone app on Android
+        - Phone app on iPhone or iPad
         - Phone browser
         - Self-hosted instance
         - Bot or SDK
@@ -51,7 +53,7 @@ body:
     id: version
     attributes:
       label: Version
-      description: For example 26.2.0. In the app, see Settings.
+      description: For example 26.3.5. In the app, see Settings.
   - type: input
     id: language
     attributes:
