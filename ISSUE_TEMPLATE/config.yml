@@ -6,3 +6,6 @@ contact_links:
   - name: Report illegal content
     url: https://zrzur.com/report
     about: Report illegal content on Zrzur. Please do not use GitHub issues for this.
+  - name: Developer documentation
+    url: https://developers.zrzur.com
+    about: The Bot API, the gateway, rate limits and errors.
