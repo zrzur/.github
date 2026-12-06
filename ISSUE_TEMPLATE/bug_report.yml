@@ -7,7 +7,7 @@ body:
       value: |
         Thanks for taking the time to report this. Zrzur is a volunteer project, so a reply can take a while.
 
-        **Found a security problem?** Do not open an issue. Follow `SECURITY.md` in this repository.
+        **Found a security problem?** Do not open an issue. Follow the [security policy](https://github.com/zrzur/.github/blob/main/SECURITY.md).
         **Please leave out** passwords, tokens, email addresses and anything private about other people, also in screenshots.
   - type: textarea
     id: what-happened
@@ -41,6 +41,7 @@ body:
         - Desktop app on Windows
         - Desktop app on macOS
         - Desktop app on Linux
+        - Zrzur Voice
         - Phone app on Android
         - Phone app on iPhone or iPad
         - Phone browser
@@ -53,7 +54,7 @@ body:
     id: version
     attributes:
       label: Version
-      description: For example 26.3.5. In the app, see Settings.
+      description: For example 26.4.0. In the app, see Settings.
   - type: input
     id: language
     attributes:

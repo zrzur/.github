@@ -1,11 +1,17 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
-  - name: Contact and security
-    url: https://zrzur.com/legal/contact
-    about: Questions, account help, or how to report a security problem privately.
+  - name: Security problem
+    url: https://github.com/zrzur/.github/blob/main/SECURITY.md
+    about: Do not open an issue. Read how to report it privately.
   - name: Report illegal content
     url: https://zrzur.com/report
     about: Report illegal content on Zrzur. Please do not use GitHub issues for this.
+  - name: Questions and account help
+    url: https://zrzur.com/legal/contact
+    about: Contact addresses for questions, account help and legal requests.
+  - name: Talk to the community
+    url: https://zrzur.cc/zrzur
+    about: Ask other people on the official Zrzur server.
   - name: Developer documentation
     url: https://developers.zrzur.com
     about: The Bot API, the gateway, rate limits and errors.

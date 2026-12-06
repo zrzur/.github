@@ -23,7 +23,7 @@ Zrzur (زرزور) is an open-source home for friends and communities. You make 
 - **Files, link previews, reactions, replies** and a message history you can go back through
 - **Discover**: public servers that anyone can find and join
 - **Bots and apps** through an open API, with slash commands, buttons and forms
-- **In the browser**, as an app for Windows, macOS and Linux, and on Android, iPhone and iPad
+- **Everywhere**: in the browser, as an app for Windows, macOS and Linux, and on Android, iPhone and iPad
 
 In Arabic, every screen reads from right to left, and English and German get the same care. The app follows your device's language.
 
@@ -43,51 +43,38 @@ In Arabic, every screen reads from right to left, and English and German get the
 | --- | --- | --- |
 | [backend](https://github.com/zrzur/backend) | REST API, real-time events, files, media proxy | Rust |
 | [web](https://github.com/zrzur/web) | The app in the browser, also a PWA | Solid.js, TypeScript |
-| [desktop](https://github.com/zrzur/desktop) | The app for Windows, macOS and Linux | Electron |
+| [desktop](https://github.com/zrzur/desktop) | The app for Windows, macOS and Linux | Tauri 2 (Rust, TypeScript) |
 | [mobile](https://github.com/zrzur/mobile) | The app for Android, iPhone and iPad | Expo, React Native |
+| [voice](https://github.com/zrzur/voice) | Zrzur Voice: voice rooms only, light enough to run while you play | Rust, Slint, LiveKit |
 | [sdk-js](https://github.com/zrzur/sdk-js) | `@zrzur/sdk`, the library for bots and apps | TypeScript |
 | [self-hosted](https://github.com/zrzur/self-hosted) | Run your own server | Docker Compose |
 | [website](https://github.com/zrzur/website) | The source of zrzur.com | Solid.js, Vite |
 
-Each has two branches: `main` is the released version, `beta` is what comes next. Every repository keeps a `CHANGELOG.md`, and its releases are on GitHub Releases.
+In most repositories `main` is the released version and `beta` is what comes next (`voice` has only `main`). Release notes are on GitHub Releases, and most repositories also keep a `CHANGELOG.md`.
 
 ## Versions
 
-Zrzur products share one version in the form **YY.M.N**: the year (`26` is 2026), the release line within that year, and the release in that line, for example **26.3.5**. Pre-releases add `-beta.N`, and every repository tags a release as `v` plus the version. The library `@zrzur/sdk` follows semantic versioning on npm.
+Zrzur products share one version in the form **YY.M.N**: the year (`26` is 2026), the release line within that year, and the release in that line, for example **26.4.0**. Pre-releases add `-beta.N`, and a release is tagged `v` plus the version. The library `@zrzur/sdk` follows semantic versioning on npm, and Zrzur Voice has its own `0.x` version.
 
 ## Who builds Zrzur
 
-Zrzur is a volunteer, open-source project. I build it in my free time, alongside school, and I pay for the servers, hosting and services out of my own pocket, with no salary or guaranteed income.
+Zrzur is a volunteer, open-source project. Its founder builds it alongside school and pays for the servers, hosting and services personally. There is no salary and no guaranteed income.
 
-I work from 6 am to 5 pm, then I have school until 10 pm. Zrzur gets the time that is left after that.
+Time and resources are limited, so an update, a fix or a reply can take a while. That does not mean Zrzur matters less. Zrzur is not a company with a budget or a full-time team: it grows step by step, and we do not promise dates we cannot keep.
 
-So an update, a fix or a reply can sometimes take a while. That's not because Zrzur doesn't matter to me. My time and resources are limited.
+Thank you to everyone who shares Zrzur, suggests ideas, reports bugs or contributes code. If you want to help with the running costs: [Support Zrzur on Ko-fi](https://ko-fi.com/zrzur).
 
-Zrzur isn't a big company with a budget or a full-time team. It grows step by step, and I won't promise dates I can't keep.
+<div dir="rtl" align="right">
 
-Thank you to everyone who supports Zrzur by sharing it, suggesting ideas, reporting bugs or contributing code. It means a lot. ❤️ If you want to help with the running costs: [Support Zrzur on Ko-fi](https://ko-fi.com/zrzur).
+### من يبني زرزور
 
-<p dir="rtl" align="right">بدي أوضح شغلة مهمة عن مشروع زرزور (Zrzur)، حتى الكل يفهم طبيعة المشروع والجهد اللي عم أبذله فيه.</p>
+زرزور مشروع تطوعي مفتوح المصدر. يبنيه مؤسسه إلى جانب دراسته، ويتحمّل شخصيًا تكاليف الخوادم والاستضافة والخدمات، دون راتب أو دخل مضمون.
 
-<p dir="rtl" align="right">زرزور مشروع تطوعي مفتوح المصدر، وأنا عم أشتغل عليه بوقتي وجهدي وعم أتحمّل تكاليف تشغيله من مصروفي الشخصي.</p>
+ولأن الوقت والإمكانات محدودة، قد يتأخر أحيانًا تحديث أو إصلاح أو ردّ، وليس ذلك لأن زرزور أقل أهمية. زرزور ليس شركة بميزانية وفريق متفرغ؛ إنه ينمو خطوة بعد خطوة، ولا نَعِد بمواعيد لا نستطيع الوفاء بها.
 
-<p dir="rtl" align="right">أنا لسه عندي مدرسة ودراسة ومسؤوليات يومية، ومع هيك بحاول أخصص أكبر قدر ممكن من وقت فراغي لتطوير زرزور. أحياناً بشتغل عليه بعد المدرسة ولساعات متأخرة من الليل، وحتى بأيام العطل والإجازات بقضي جزء كبير من وقتي بتطوير المنصة وإصلاح المشاكل وتحسين الخدمات.</p>
+شكرًا لكل من يشارك زرزور أو يقترح الأفكار أو يبلّغ عن الأخطاء أو يساهم بالشيفرة. ومن أراد المساعدة في تكاليف التشغيل: [ادعم زرزور على Ko-fi](https://ko-fi.com/zrzur).
 
-<p dir="rtl" align="right">أنا عم إشتغل من الساعة 6 الصبح للساعة 5 العصر، وبعدين عندي مدرسة لحد الساعة 10 بالليل، وزرزور بشتغل عليه بالوقت اللي بيضل بعد هيك.</p>
-
-<p dir="rtl" align="right">والموضوع مو بس وقت وتعب. أنا كمان عم أدفع من جيبتي تكاليف الخوادم (Servers) والاستضافة والخدمات اللازمة حتى يضل زرزور شغّال ومتاح للمستخدمين. يعني المشروع عم ياخد مني وقت وجهد ومصاريف شخصية، وكل هالشي عم أعمله بشكل تطوعي، مو مقابل راتب أو مردود مالي مضمون.</p>
-
-<p dir="rtl" align="right">أنا عم حاول أوازن بين المدرسة والدراسة وحياتي الشخصية وبين تطوير المشروع وتحمّل تكاليفه. ولهيك ممكن أحياناً أتأخر بتحديث أو إصلاح مشكلة أو الرد على الرسائل، مو لأن المشروع مو مهم عندي، بالعكس، لكن لأن عندي التزامات ووقت وإمكانيات محدودة.</p>
-
-<p dir="rtl" align="right">زرزور بالنسبة إلي مو مجرد موقع إلكتروني، بل مشروع عم أبنيه خطوة بخطوة، وعم أستثمر فيه من وقتي وجهدي ومصروفي الشخصي لأني مؤمن بفكرته وبمستقبله.</p>
-
-<p dir="rtl" align="right">ما بدي حدا يفهم إن زرزور شركة كبيرة وراها ميزانية ضخمة أو فريق موظفين متفرغين على مدار الساعة. هو مشروع تطوعي عم يكبر تدريجياً، وكل تطوير فيه بده وقت وشغل وتكاليف.</p>
-
-<p dir="rtl" align="right">أنا ما عم أطلب من حدا يتحمّل مسؤولياتي، لكن بطلب من الجميع يتفهّموا طبيعة المشروع ويحترموا الوقت والجهد المبذول فيه.</p>
-
-<p dir="rtl" align="right">رح ضل أعمل اللي بقدر عليه حتى يتطور زرزور ويصير أفضل، لكن بدون ما أوعد بمواعيد أو التزامات أكبر من قدرتي.</p>
-
-<p dir="rtl" align="right">وشكراً لكل شخص عم يدعم زرزور، سواء بالمشاركة أو الاقتراحات أو الإبلاغ عن الأخطاء أو المساهمة بالتطوير. دعمكم وتفهّمكم بيعنوا إلي الكثير. ❤️</p>
+</div>
 
 ## Take part
 
@@ -97,7 +84,7 @@ Thank you to everyone who supports Zrzur by sharing it, suggesting ideas, report
 - **Building a bot or an app?** Start at [developers.zrzur.com](https://developers.zrzur.com).
 - **Want to talk?** Join the [official server](https://zrzur.cc/zrzur).
 - **Anything else:** support@zrzur.com
-- ☕ Support the running costs: [ko-fi.com/zrzur](https://ko-fi.com/zrzur)
+- **Support the running costs:** [ko-fi.com/zrzur](https://ko-fi.com/zrzur)
 
 ## Where Zrzur comes from
 
@@ -111,6 +98,7 @@ Zrzur is built on **Stoat**, the open-source chat software that used to be calle
 | self-hosted | [stoatchat/self-hosted](https://github.com/stoatchat/self-hosted) | |
 | sdk-js | stoat.js, © Pawel Makles and contributors | |
 | mobile | Written for Zrzur; parts taken from Zrzur Web | |
+| voice | Written for Zrzur; not based on a Stoat or Revolt client | |
 
 The server is licensed under AGPL-3.0 or later, the apps under AGPL-3.0 only (as their upstream code grants), and the library under MIT. Every repository keeps the original copyright notices in `NOTICE` and lists our changes in `MODIFICATIONS.md`.
 

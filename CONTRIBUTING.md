@@ -12,13 +12,14 @@ Zrzur is a volunteer project. It is built in free time, alongside work and schoo
 | --- | --- |
 | [backend](https://github.com/zrzur/backend) | API, real-time events, files and media services (Rust) |
 | [web](https://github.com/zrzur/web) | The web app (Solid.js) |
-| [desktop](https://github.com/zrzur/desktop) | The desktop app (Electron) |
+| [desktop](https://github.com/zrzur/desktop) | The desktop app (Tauri 2: Rust and TypeScript) |
 | [mobile](https://github.com/zrzur/mobile) | The phone app (Expo, React Native) |
+| [voice](https://github.com/zrzur/voice) | Zrzur Voice, the voice-only app (Rust, Slint) |
 | [sdk-js](https://github.com/zrzur/sdk-js) | `@zrzur/sdk`, the library for bots and apps |
 | [self-hosted](https://github.com/zrzur/self-hosted) | Run your own instance with Docker |
 | [website](https://github.com/zrzur/website) | The source of zrzur.com |
 
-- `main` is the released version. `beta` is what comes next.
+- `main` is the released version. `beta` is what comes next. (`voice` has only `main`.)
 - Branch from `beta` and open your pull request into `beta`.
 - One topic per pull request. Fill in the checklist in the pull request template.
 
@@ -31,7 +32,7 @@ Zrzur is a volunteer project. It is built in free time, alongside work and schoo
 
 ## The publication guard
 
-Every public Zrzur repository checks its files against `PUBLIC_SOURCE_MANIFEST.json`, so nothing private is published by mistake. If CI stops with `source differs from reviewed manifest`:
+Every public Zrzur repository except `voice` checks its files against `PUBLIC_SOURCE_MANIFEST.json`, so nothing private is published by mistake. If CI stops with `source differs from reviewed manifest`:
 
 ```bash
 python3 scripts/publication_guard.py --write   # writes a candidate manifest
