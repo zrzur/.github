@@ -20,7 +20,6 @@ Zrzur is a volunteer project. It is built in free time, alongside work and schoo
 | [sdk-js](https://github.com/zrzur/sdk-js) | `@zrzur/sdk`, the library for bots and apps |
 | [self-hosted](https://github.com/zrzur/self-hosted) | Run your own instance with Docker |
 | [hooks](https://github.com/zrzur/hooks) | Zrzur Hooks, the webhook message designer |
-| [quran-bot](https://github.com/zrzur/quran-bot) | The Quran bot (Node.js) |
 | [website](https://github.com/zrzur/website) | The source of zrzur.com |
 
 - `main` is the released version. `beta` is what comes next. (`voice` has only `main`.)
