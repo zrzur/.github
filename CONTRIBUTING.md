@@ -12,11 +12,15 @@ Zrzur is a volunteer project. It is built in free time, alongside work and schoo
 | --- | --- |
 | [backend](https://github.com/zrzur/backend) | API, real-time events, files and media services (Rust) |
 | [web](https://github.com/zrzur/web) | The web app (Solid.js) |
-| [desktop](https://github.com/zrzur/desktop) | The desktop app (Tauri 2: Rust and TypeScript) |
+| [native](https://github.com/zrzur/native) | The desktop app and Zrzur Core (Rust, GPUI) |
+| [desktop](https://github.com/zrzur/desktop) | The earlier desktop app, up to 26.5.0 (Tauri 2) |
 | [mobile](https://github.com/zrzur/mobile) | The phone app (Expo, React Native) |
 | [voice](https://github.com/zrzur/voice) | Zrzur Voice, the voice-only app (Rust, Slint) |
+| [cafe](https://github.com/zrzur/cafe) | Zrzur Café, for a gaming café's own network (Rust, Slint) |
 | [sdk-js](https://github.com/zrzur/sdk-js) | `@zrzur/sdk`, the library for bots and apps |
 | [self-hosted](https://github.com/zrzur/self-hosted) | Run your own instance with Docker |
+| [hooks](https://github.com/zrzur/hooks) | Zrzur Hooks, the webhook message designer |
+| [quran-bot](https://github.com/zrzur/quran-bot) | The Quran bot (Node.js) |
 | [website](https://github.com/zrzur/website) | The source of zrzur.com |
 
 - `main` is the released version. `beta` is what comes next. (`voice` has only `main`.)
@@ -26,7 +30,7 @@ Zrzur is a volunteer project. It is built in free time, alongside work and schoo
 ## Before you open a pull request
 
 - Run the build and the tests listed in the repository's README.
-- New user-facing text comes in English, Arabic (Modern Standard Arabic) and German.
+- New user-facing text comes in seven languages: English, Arabic (Modern Standard Arabic), German, French, Spanish, Russian and Simplified Chinese.
 - Keep every licence file and copyright notice as it is. Code that came from Stoat (formerly Revolt) keeps its notices.
 - Never commit passwords, keys, tokens, `.env` files, real configuration, logs, build output or user data.
 
