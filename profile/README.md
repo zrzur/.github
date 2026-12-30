@@ -9,7 +9,7 @@
   <a href="#every-release-explained">Every release</a> &nbsp;&nbsp;
   <a href="#build-on-it">Build on it</a> &nbsp;&nbsp;
   <a href="https://zrzur.cc/zrzur">Official server</a> &nbsp;&nbsp;
-  <a href="#بالعربية">العربية</a>
+  <a href="https://zrzur.com/ar">العربية</a>
 </p>
 
 ## What Zrzur is
@@ -63,7 +63,6 @@ The installers are not code-signed yet, so Windows and macOS ask before the firs
 |---|---|---|---|
 | [sdk-js](https://github.com/zrzur/sdk-js) | `@zrzur/sdk`, the library for bots and apps | TypeScript | [![npm](https://img.shields.io/npm/v/%40zrzur%2Fsdk?label=)](https://www.npmjs.com/package/@zrzur/sdk) |
 | [hooks](https://github.com/zrzur/hooks) | [hooks.zrzur.com](https://hooks.zrzur.com): design a message and send it through a webhook | TypeScript, Vite | Always the newest |
-| [quran-bot](https://github.com/zrzur/quran-bot) | A bot that recites the Quran in a voice room, around the clock | Node.js, LiveKit | No release yet |
 
 ### Around it
 
@@ -133,58 +132,3 @@ Zrzur is built on **Stoat**, the open-source chat software that used to be calle
 The server is licensed under AGPL-3.0 or later, the apps under AGPL-3.0 only (as their upstream code grants), and the library under MIT. Each repository says it in its `LICENSE`, and those that hold code of others keep the notices in `NOTICE` and list our changes in `MODIFICATIONS.md`.
 
 Zrzur is an independent project and is not affiliated with Stoat, stoat.chat or Revolt Platforms Ltd. Please do not report Zrzur issues to the Stoat team.
-
----
-
-<div dir="rtl" align="right">
-
-## بالعربية
-
-### ما هو زرزور
-
-**بيت مفتوح المصدر للأصدقاء والمجتمعات.** تنشئ سيرفرًا وتدعو من تحب، ثم تتحدثون: كتابةً أو صوتًا أو بمشاركة الشاشة. وهو مشروع تطوعي.
-
-- **سيرفرات** بقنوات نصية وصوتية ومواضيع ومنتديات وأدوار وصلاحيات
-- **صوت وفيديو ومشاركة شاشة**، مع مفاتيح تعمل واللعبة أمامك
-- **للمجتمعات:** بطولات وفرق وفعاليات وطلبات انضمام وتذاكر دعم وإشراف تلقائي
-- **خصوصية:** يمكن تشفير الرسائل المباشرة والمجموعات من طرف إلى طرف
-- **Discover:** سيرفرات عامة يجدها الجميع وينضمون إليها
-- **بوتات وتطبيقات** عبر واجهة برمجية مفتوحة
-- **في كل مكان:** في المتصفح، وعلى ويندوز وماك ولينكس، وعلى أندرويد
-
-التطبيقات بسبع لغات، والعربية فيها من اليمين إلى اليسار. ولا إعلانات.
-
-### كيف تحصل عليه
-
-- **في المتصفح:** افتح [app.zrzur.com](https://app.zrzur.com) دون تثبيت شيء
-- **ويندوز وماك ولينكس:** من [صفحة التنزيل](https://zrzur.com/ar/download)
-- **أندرويد:** ملف APK من [أحدث إصدار](https://github.com/zrzur/mobile/releases/latest)، فالتطبيق ليس في المتجر بعد
-- **آيفون وآيباد:** لا يوجد تنزيل بعد، ويمكنك إضافة تطبيق الويب إلى الشاشة الرئيسية
-- **على سيرفرك الخاص:** من مستودع [self-hosted](https://github.com/zrzur/self-hosted)
-
-### المشاريع
-
-- تطبيق المتصفح: [web](https://github.com/zrzur/web)
-- تطبيق الكمبيوتر: [native](https://github.com/zrzur/native)
-- تطبيق الهاتف: [mobile](https://github.com/zrzur/mobile)
-- للغرف الصوتية فقط، وهو خفيف أثناء اللعب: [voice](https://github.com/zrzur/voice)
-- لمقاهي الألعاب على شبكتها الداخلية: [cafe](https://github.com/zrzur/cafe)
-- السيرفر نفسه: [backend](https://github.com/zrzur/backend)
-- لتشغيل زرزور على سيرفرك: [self-hosted](https://github.com/zrzur/self-hosted)
-- مكتبة البوتات: [sdk-js](https://github.com/zrzur/sdk-js)
-- لتصميم رسائل الويب هوك: [hooks](https://github.com/zrzur/hooks)
-- بوت القرآن الكريم: [quran-bot](https://github.com/zrzur/quran-bot)
-
-### الإصدارات
-
-لكل إصدار صفحة تشرح الجديد وما أُصلح، وأي ملف يناسب جهازك. تجد القائمة أعلاه في قسم [Every release, explained](#every-release-explained)، وشرح الإصدارات الكبيرة بالعربية في [مدونة زرزور](https://zrzur.com/ar/blog).
-
-### من يبني زرزور
-
-زرزور مشروع تطوعي مفتوح المصدر. يبنيه مؤسسه إلى جانب عمله ودراسته، ويتحمّل شخصيًا تكاليف السيرفرات والاستضافة والخدمات. لا تقف خلفه شركة ولا فريق متفرغ، ولا راتب فيه.
-
-لذلك قد يتأخر أحيانًا تحديث أو إصلاح أو رد، لكننا نقرأ كل بلاغ. ولا نعد بمواعيد لا نستطيع الوفاء بها، ونكتب بوضوح ما لم نجرّبه بعد.
-
-شكرًا لكل من يشارك زرزور أو يقترح فكرة أو يبلّغ عن خطأ أو يساهم بالشيفرة. وللمساعدة في تكاليف التشغيل: [زرزور على Ko-fi](https://ko-fi.com/zrzur).
-
-</div>
