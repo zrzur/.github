@@ -164,10 +164,16 @@ Zrzur is an independent project and is not affiliated with Stoat, stoat.chat or 
 
 ### المشاريع
 
-- **[web](https://github.com/zrzur/web)** تطبيق المتصفح، و**[native](https://github.com/zrzur/native)** تطبيق الكمبيوتر، و**[mobile](https://github.com/zrzur/mobile)** تطبيق الهاتف
-- **[voice](https://github.com/zrzur/voice)** للغرف الصوتية فقط، وهو خفيف أثناء اللعب، و**[cafe](https://github.com/zrzur/cafe)** لمقاهي الألعاب على شبكتها الداخلية
-- **[backend](https://github.com/zrzur/backend)** السيرفر نفسه، و**[self-hosted](https://github.com/zrzur/self-hosted)** لتشغيل زرزور على سيرفرك
-- **[sdk-js](https://github.com/zrzur/sdk-js)** مكتبة البوتات، و**[hooks](https://github.com/zrzur/hooks)** لتصميم رسائل الويب هوك، و**[quran-bot](https://github.com/zrzur/quran-bot)** بوت القرآن الكريم
+- تطبيق المتصفح: [web](https://github.com/zrzur/web)
+- تطبيق الكمبيوتر: [native](https://github.com/zrzur/native)
+- تطبيق الهاتف: [mobile](https://github.com/zrzur/mobile)
+- للغرف الصوتية فقط، وهو خفيف أثناء اللعب: [voice](https://github.com/zrzur/voice)
+- لمقاهي الألعاب على شبكتها الداخلية: [cafe](https://github.com/zrzur/cafe)
+- السيرفر نفسه: [backend](https://github.com/zrzur/backend)
+- لتشغيل زرزور على سيرفرك: [self-hosted](https://github.com/zrzur/self-hosted)
+- مكتبة البوتات: [sdk-js](https://github.com/zrzur/sdk-js)
+- لتصميم رسائل الويب هوك: [hooks](https://github.com/zrzur/hooks)
+- بوت القرآن الكريم: [quran-bot](https://github.com/zrzur/quran-bot)
 
 ### الإصدارات
 
