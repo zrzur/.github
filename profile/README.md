@@ -160,13 +160,13 @@ Zrzur is an independent project and is not affiliated with Stoat, stoat.chat or 
 - **ويندوز وماك ولينكس:** من [صفحة التنزيل](https://zrzur.com/ar/download)
 - **أندرويد:** ملف APK من [أحدث إصدار](https://github.com/zrzur/mobile/releases/latest)، فالتطبيق ليس في المتجر بعد
 - **آيفون وآيباد:** لا يوجد تنزيل بعد، ويمكنك إضافة تطبيق الويب إلى الشاشة الرئيسية
-- **على خادمك الخاص:** من مستودع [self-hosted](https://github.com/zrzur/self-hosted)
+- **على سيرفرك الخاص:** من مستودع [self-hosted](https://github.com/zrzur/self-hosted)
 
 ### المشاريع
 
 - **[web](https://github.com/zrzur/web)** تطبيق المتصفح، و**[native](https://github.com/zrzur/native)** تطبيق الكمبيوتر، و**[mobile](https://github.com/zrzur/mobile)** تطبيق الهاتف
 - **[voice](https://github.com/zrzur/voice)** للغرف الصوتية فقط، وهو خفيف أثناء اللعب، و**[cafe](https://github.com/zrzur/cafe)** لمقاهي الألعاب على شبكتها الداخلية
-- **[backend](https://github.com/zrzur/backend)** الخادم، و**[self-hosted](https://github.com/zrzur/self-hosted)** لتشغيل زرزور على خادمك
+- **[backend](https://github.com/zrzur/backend)** السيرفر نفسه، و**[self-hosted](https://github.com/zrzur/self-hosted)** لتشغيل زرزور على سيرفرك
 - **[sdk-js](https://github.com/zrzur/sdk-js)** مكتبة البوتات، و**[hooks](https://github.com/zrzur/hooks)** لتصميم رسائل الويب هوك، و**[quran-bot](https://github.com/zrzur/quran-bot)** بوت القرآن الكريم
 
 ### الإصدارات
@@ -175,7 +175,7 @@ Zrzur is an independent project and is not affiliated with Stoat, stoat.chat or 
 
 ### من يبني زرزور
 
-زرزور مشروع تطوعي مفتوح المصدر. يبنيه مؤسسه إلى جانب عمله ودراسته، ويتحمّل شخصيًا تكاليف الخوادم والاستضافة والخدمات. لا تقف خلفه شركة ولا فريق متفرغ، ولا راتب فيه.
+زرزور مشروع تطوعي مفتوح المصدر. يبنيه مؤسسه إلى جانب عمله ودراسته، ويتحمّل شخصيًا تكاليف السيرفرات والاستضافة والخدمات. لا تقف خلفه شركة ولا فريق متفرغ، ولا راتب فيه.
 
 لذلك قد يتأخر أحيانًا تحديث أو إصلاح أو رد، لكننا نقرأ كل بلاغ. ولا نعد بمواعيد لا نستطيع الوفاء بها، ونكتب بوضوح ما لم نجرّبه بعد.
 
