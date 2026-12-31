@@ -77,6 +77,7 @@ Each release page says what is new in plain words, what was repaired, and which 
 
 | Version | Date | What it brought |
 |---|---|---|
+| [27.0.4](https://github.com/zrzur/native/releases/tag/v27.0.4) | 31 December 2026 | Desktop: a security fix, and full screen that stays full |
 | [27.0.3](https://github.com/zrzur/native/releases/tag/v27.0.3) | 24 December 2026 | Repairs for the developer portal and for Arabic on Discover |
 | [27.0.2](https://github.com/zrzur/native/releases/tag/v27.0.2) | 24 December 2026 | Zrzur Voice inside the desktop app, and a streamer mode that hides the whole app |
 | [27.0.1](https://github.com/zrzur/native/releases/tag/v27.0.1) | 21 December 2026 | Desktop: about 120 MB of memory at rest instead of about 1 GB |
@@ -89,7 +90,7 @@ Each release page says what is new in plain words, what was repaired, and which 
 | [**26.2.0**](https://github.com/zrzur/web/releases/tag/v26.2.0) | 20 November 2026 | Events, saved messages, and moving a server over from a template |
 | [26.0.0](https://github.com/zrzur/web/releases/tag/v26.0.0) | 8 November 2026 | The first public release |
 
-**How the numbers work.** `27.0.3` is the release line and the release in it. Pre-releases end in `-beta.N`, and tags are `v` plus the version. The parts do not all move together: a repair for the desktop app alone gives only the desktop app a new number. Zrzur Voice and Zrzur Café count on their own from `0.1.0`, and `@zrzur/sdk` follows semantic versioning on npm.
+**How the numbers work.** `27.0.4` is the release line and the release in it. Pre-releases end in `-beta.N`, and tags are `v` plus the version. The parts do not all move together: a repair for the desktop app alone gives only the desktop app a new number. Zrzur Voice and Zrzur Café count on their own from `0.1.0`, and `@zrzur/sdk` follows semantic versioning on npm.
 
 ## Build on it
 
