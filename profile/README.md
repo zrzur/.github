@@ -66,6 +66,7 @@ The installers are not code-signed yet, so Windows and macOS ask before the firs
 | Project | What it is | Built with | Newest |
 |---|---|---|---|
 | [sdk-js](https://github.com/zrzur/sdk-js) | `@zrzur/sdk`, the library for bots and apps | TypeScript | [![npm](https://img.shields.io/npm/v/%40zrzur%2Fsdk?label=)](https://www.npmjs.com/package/@zrzur/sdk) |
+| [bots](https://github.com/zrzur/bots) | 18 ready-made bots, and a core to build your own on |  |
 | [hooks](https://github.com/zrzur/hooks) | [hooks.zrzur.com](https://hooks.zrzur.com): design a message and send it through a webhook | TypeScript, Vite | Always the newest |
 
 ### Around it
