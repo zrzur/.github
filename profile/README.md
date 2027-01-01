@@ -16,6 +16,10 @@
 
 **An open-source home for friends and communities.** You make a server, invite your people, and talk: in text channels, on voice, or with your screen shared. A volunteer project.
 
+<p align="center">
+  <img src="https://github.com/zrzur/.github/raw/main/profile/app.png" alt="Zrzur on the desktop: a server with its channels, a poll in the chat and the member list" width="100%">
+</p>
+
 - **Servers** with text and voice channels, threads, forums, roles and permissions
 - **Voice, video and screen sharing**, with keys that work while a game is in front
 - **For communities:** tournaments, teams, events, applications, tickets and AutoMod
